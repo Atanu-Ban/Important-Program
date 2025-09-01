@@ -1,0 +1,23 @@
+import java.io.*;
+
+public class Largest_Number_Array {
+
+    // Static method to find the largest element in the array
+    static int largest(int[] arr) {
+        int max = arr[0];
+
+        // Traverse array elements from the second and
+        // compare every element with current max
+        for (int i = 1; i < arr.length; i++) {
+            if (arr[i] > max)
+                max = arr[i];
+        }
+
+        return max;
+    }
+
+    public static void main(String[] args) {
+        int arr[] = { 10, 324, 45, 90, 9808 };
+        System.out.println("Largest in given array is: " + largest(arr));
+    }
+}
